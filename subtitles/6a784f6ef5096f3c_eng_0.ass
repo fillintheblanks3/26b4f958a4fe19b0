@@ -1,0 +1,480 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:19.08,0:00:20.11,Default,,0,0,0,,Hee hee hee hee!
+Dialogue: 0,0:00:28.02,0:00:28.72,Default,,0,0,0,,AAAAAHH!
+Dialogue: 0,0:00:35.53,0:00:36.56,Default,,0,0,0,,AAAAHHHH!
+Dialogue: 0,0:00:39.87,0:00:44.57,Default,,0,0,0,,{\i1}Kid versus Kat versus{\i0}\N{\i1}Kid versus Kat!!!{\i0}
+Dialogue: 0,0:00:53.14,0:00:55.21,Default,,0,0,0,,{\i1}Ah. Three more days{\i0}\N{\i1}'til Christmas{\i0}
+Dialogue: 0,0:00:55.21,0:00:58.64,Default,,0,0,0,,and the Capt. Blasteroid\NBoosterific Rocket Ripper!
+Dialogue: 0,0:00:58.65,0:01:01.25,Default,,0,0,0,,Only if there's three more\Ndays of good behaviour, sport.
+Dialogue: 0,0:01:01.25,0:01:02.62,Default,,0,0,0,,No sweat, Dad!
+Dialogue: 0,0:01:02.62,0:01:04.59,Default,,0,0,0,,Besides, at the\Nrate we're going,
+Dialogue: 0,0:01:04.59,0:01:06.29,Default,,0,0,0,,that's about how long\Nit'll take to untangle
+Dialogue: 0,0:01:06.29,0:01:07.56,Default,,0,0,0,,all these lights.
+Dialogue: 0,0:01:07.56,0:01:08.86,Default,,0,0,0,,Agh!
+Dialogue: 0,0:01:08.86,0:01:10.59,Default,,0,0,0,,You know when\NI was your age;
+Dialogue: 0,0:01:10.60,0:01:13.57,Default,,0,0,0,,Dad and I would decorate\Nthe house together.
+Dialogue: 0,0:01:13.57,0:01:17.31,Default,,0,0,0,,It's been a long time\Nsince your Grandma and\NGrandpa have visited.
+Dialogue: 0,0:01:17.30,0:01:20.20,Default,,0,0,0,,I was hoping these\Nlights would get me into\Nthe Christmas spirit,
+Dialogue: 0,0:01:20.21,0:01:24.91,Default,,0,0,0,,but all I see are,\Nugh, tangled wires.
+Dialogue: 0,0:01:24.91,0:01:26.11,Default,,0,0,0,,Not for long!
+Dialogue: 0,0:01:26.11,0:01:27.58,Default,,0,0,0,,Ha! That's my boy.
+Dialogue: 0,0:01:39.59,0:01:40.66,Default,,0,0,0,,{\i1}Mr. Kaaaa-at!{\i0}
+Dialogue: 0,0:01:46.60,0:01:49.17,Default,,0,0,0,,I'm checking my\NChristmas list Mr. Kat!
+Dialogue: 0,0:01:49.17,0:01:51.20,Default,,0,0,0,,I'll send it to\NSanta Claus!
+Dialogue: 0,0:01:51.20,0:01:52.57,Default,,0,0,0,,And on Christmas Eve,
+Dialogue: 0,0:01:52.57,0:01:54.77,Default,,0,0,0,,he'll bring me\Neverything I asked for.
+Dialogue: 0,0:01:54.77,0:01:56.34,Default,,0,0,0,,If he knows what's\Ngood for him.
+Dialogue: 0,0:01:56.34,0:01:57.94,Default,,0,0,0,,Hmmmm.
+Dialogue: 0,0:01:59.18,0:02:00.18,Default,,0,0,0,,Phone!
+Dialogue: 0,0:02:00.18,0:02:01.28,Default,,0,0,0,,{\i1}Hello?{\i0}
+Dialogue: 0,0:02:01.28,0:02:02.28,Default,,0,0,0,,{\i1}Ohhhhhhh!{\i0}
+Dialogue: 0,0:02:02.28,0:02:03.58,Default,,0,0,0,,{\i1}Grandma and Grandpa!{\i0}
+Dialogue: 0,0:02:03.58,0:02:05.11,Default,,0,0,0,,{\i1}Merry Christmas!{\i0}
+Dialogue: 0,0:02:05.12,0:02:07.02,Default,,0,0,0,,Grandma, I'm double-\Nchecking my Christmas list
+Dialogue: 0,0:02:07.02,0:02:09.65,Default,,0,0,0,,and Daddy and Coop are putting\Nup lights and then ...
+Dialogue: 0,0:02:09.66,0:02:11.16,Default,,0,0,0,,I'll give 'em the\Nhighlights, sweetie.
+Dialogue: 0,0:02:11.16,0:02:11.93,Default,,0,0,0,,Hi Mom?
+Dialogue: 0,0:02:11.92,0:02:13.62,Default,,0,0,0,,Burton, darling!
+Dialogue: 0,0:02:13.63,0:02:16.23,Default,,0,0,0,,We've got an extra-special\NChristmas surprise
+Dialogue: 0,0:02:16.23,0:02:18.36,Default,,0,0,0,,{\i1}for you and the kids.{\i0}
+Dialogue: 0,0:02:18.36,0:02:19.63,Default,,0,0,0,,A surprise?
+Dialogue: 0,0:02:19.63,0:02:20.76,Default,,0,0,0,,For us?
+Dialogue: 0,0:02:20.77,0:02:22.80,Default,,0,0,0,,Millie, stop looking\Nfor your presents.
+Dialogue: 0,0:02:22.80,0:02:24.27,Default,,0,0,0,,{\i1}We're hopping on a plane{\i0}
+Dialogue: 0,0:02:24.27,0:02:26.17,Default,,0,0,0,,and we're going to\Nbe there tonight!
+Dialogue: 0,0:02:26.17,0:02:27.80,Default,,0,0,0,,Your shot, honey bun.
+Dialogue: 0,0:02:27.81,0:02:29.34,Default,,0,0,0,,{\i1}Really?{\i0}
+Dialogue: 0,0:02:29.34,0:02:31.61,Default,,0,0,0,,We'll have an old-fashioned\Nfamily Christmas,
+Dialogue: 0,0:02:31.61,0:02:33.18,Default,,0,0,0,,just like we used to!
+Dialogue: 0,0:02:34.35,0:02:36.05,Default,,0,0,0,,Hey!
+Dialogue: 0,0:02:36.05,0:02:37.68,Default,,0,0,0,,I'm gonna deck your halls!
+Dialogue: 0,0:02:40.75,0:02:42.72,Default,,0,0,0,,Can't wait to see you. Bye.
+Dialogue: 0,0:02:42.72,0:02:44.85,Default,,0,0,0,,Kids! Your grandparents\Nare coming!
+Dialogue: 0,0:02:44.86,0:02:48.13,Default,,0,0,0,,Can we hold off on destroying\Nthe house for two days?
+Dialogue: 0,0:02:50.30,0:02:52.03,Default,,0,0,0,,Pretty!
+Dialogue: 0,0:02:53.13,0:02:55.26,Default,,0,0,0,,Here's my\NChristmas list,\NDaddy.
+Dialogue: 0,0:02:55.27,0:02:58.37,Default,,0,0,0,,Fishy Frisky Bits\Nand plutonium?
+Dialogue: 0,0:02:58.37,0:02:59.27,Default,,0,0,0,,Girls.
+Dialogue: 0,0:02:59.27,0:03:00.97,Default,,0,0,0,,I'll never understand them.
+Dialogue: 0,0:03:04.31,0:03:05.64,Default,,0,0,0,,How's it look, son?
+Dialogue: 0,0:03:06.41,0:03:09.35,Default,,0,0,0,,Uh, great Dad.
+Dialogue: 0,0:03:09.35,0:03:11.35,Default,,0,0,0,,One strand of lights\Nis all you need
+Dialogue: 0,0:03:11.35,0:03:13.05,Default,,0,0,0,,when you have\NChristmas spirit.
+Dialogue: 0,0:03:13.05,0:03:14.22,Default,,0,0,0,,Ahhh!
+Dialogue: 0,0:03:15.85,0:03:18.09,Default,,0,0,0,,Ah! Up your face!
+Dialogue: 0,0:03:18.09,0:03:20.72,Default,,0,0,0,,Hmmph! All flash,\Nno spirit.
+Dialogue: 0,0:03:20.73,0:03:22.06,Default,,0,0,0,,{\i1}Burtonburger!{\i0}
+Dialogue: 0,0:03:22.06,0:03:23.86,Default,,0,0,0,,Is that sad old\Nstrand of lights
+Dialogue: 0,0:03:23.86,0:03:25.36,Default,,0,0,0,,all you're going\Nto put up?
+Dialogue: 0,0:03:26.40,0:03:27.70,Default,,0,0,0,,Pa-thetic!
+Dialogue: 0,0:03:27.70,0:03:29.30,Default,,0,0,0,,Tilt him up, Filbert!
+Dialogue: 0,0:03:29.30,0:03:32.37,Default,,0,0,0,,{\i1}Santa's taking{\i0}\N{\i1}off, not parking!{\i0}
+Dialogue: 0,0:03:32.37,0:03:34.70,Default,,0,0,0,,Merry Christmas to\Nyou too, Old Lady...
+Dialogue: 0,0:03:34.71,0:03:36.74,Default,,0,0,0,,uh, Mrs. Munson.
+Dialogue: 0,0:03:36.74,0:03:38.24,Default,,0,0,0,,Time to power up, sport!
+Dialogue: 0,0:03:38.24,0:03:40.31,Default,,0,0,0,,Just let me check\Nthe breakers.
+Dialogue: 0,0:03:47.95,0:03:51.19,Default,,0,0,0,,Are we on track for\Ncoordinated Christmas presents?
+Dialogue: 0,0:03:51.19,0:03:55.06,Default,,0,0,0,,Yup. I asked for the\NCaptain Blasteroid\NBoosterific Rocket Ripper
+Dialogue: 0,0:03:55.06,0:03:58.50,Default,,0,0,0,,to go with the\NBlasteroid's Asteroid\NOutpost Zed you asked for.
+Dialogue: 0,0:03:58.50,0:04:00.33,Default,,0,0,0,,Yes! Perfect.
+Dialogue: 0,0:04:00.33,0:04:01.90,Default,,0,0,0,,Yup.
+Dialogue: 0,0:04:01.90,0:04:03.93,Default,,0,0,0,,Um, what's up?
+Dialogue: 0,0:04:03.94,0:04:06.11,Default,,0,0,0,,My grandparents are\Ncoming for Christmas.
+Dialogue: 0,0:04:06.10,0:04:07.43,Default,,0,0,0,,Dad wants everything\Nto be perfect
+Dialogue: 0,0:04:07.44,0:04:09.41,Default,,0,0,0,,but I know Kat's gonna\Nmess everything up
+Dialogue: 0,0:04:09.41,0:04:10.98,Default,,0,0,0,,like he always does.
+Dialogue: 0,0:04:10.98,0:04:12.95,Default,,0,0,0,,Then do what Captain\NBlasteroid would do.
+Dialogue: 0,0:04:12.95,0:04:15.32,Default,,0,0,0,,Negotiate a cease-fire.
+Dialogue: 0,0:04:15.31,0:04:16.48,Default,,0,0,0,,A cease-fire?
+Dialogue: 0,0:04:16.48,0:04:18.05,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:04:18.05,0:04:19.98,Default,,0,0,0,,And I know just\Nhow to get it.
+Dialogue: 0,0:04:19.99,0:04:22.02,Default,,0,0,0,,By doing nothing!
+Dialogue: 0,0:04:22.02,0:04:24.19,Default,,0,0,0,,Even if Kat scratches me\Nfrom head to toe
+Dialogue: 0,0:04:24.19,0:04:27.99,Default,,0,0,0,,and uses my room as a litter\Nbox, I will not retaliate!
+Dialogue: 0,0:04:27.99,0:04:29.39,Default,,0,0,0,,Right on!
+Dialogue: 0,0:04:29.39,0:04:32.33,Default,,0,0,0,,You can't control Kat\Nbut you can control you.
+Dialogue: 0,0:04:32.33,0:04:34.33,Default,,0,0,0,,You've got to turn\Nthe other Coop!
+Dialogue: 0,0:04:34.33,0:04:37.00,Default,,0,0,0,,{\i1}Okay, Coop! Plug{\i0}\N{\i1}that baby in!{\i0}
+Dialogue: 0,0:04:44.41,0:04:45.14,Default,,0,0,0,,Meow?
+Dialogue: 0,0:04:58.32,0:04:59.35,Default,,0,0,0,,GRRRRR!
+Dialogue: 0,0:04:59.36,0:05:00.39,Default,,0,0,0,,Uh oh!
+Dialogue: 0,0:05:00.39,0:05:01.39,Default,,0,0,0,,Do nothing!
+Dialogue: 0,0:05:01.39,0:05:02.82,Default,,0,0,0,,Do nothing!
+Dialogue: 0,0:05:02.83,0:05:04.20,Default,,0,0,0,,Hiissssss!
+Dialogue: 0,0:05:04.20,0:05:06.20,Default,,0,0,0,,Remember, turn\Nthe other Coop!
+Dialogue: 0,0:05:06.20,0:05:09.10,Default,,0,0,0,,{\i1}Owww! Yeow! I don't want to{\i0}\N{\i1}fight! I don't want to fight!{\i0}
+Dialogue: 0,0:05:09.10,0:05:10.27,Default,,0,0,0,,{\i1}I'm doing nothing! OW!{\i0}
+Dialogue: 0,0:05:15.24,0:05:16.77,Default,,0,0,0,,Your grandparents\Nwill be here soon.
+Dialogue: 0,0:05:16.78,0:05:18.28,Default,,0,0,0,,We've go to get\Nthe tree up!
+Dialogue: 0,0:05:19.31,0:05:20.48,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:05:20.48,0:05:23.48,Default,,0,0,0,,Oh. Heh heh.
+Dialogue: 0,0:05:23.48,0:05:25.45,Default,,0,0,0,,It's not very Christmassy.
+Dialogue: 0,0:05:25.45,0:05:28.42,Default,,0,0,0,,Once it's decorated\Nit'll be beautiful!
+Dialogue: 0,0:05:29.92,0:05:30.79,Default,,0,0,0,,Oh.
+Dialogue: 0,0:05:31.99,0:05:33.26,Default,,0,0,0,,I'll get it.
+Dialogue: 0,0:05:33.26,0:05:34.03,Default,,0,0,0,,{\i1}Hello?{\i0}
+Dialogue: 0,0:05:34.03,0:05:36.96,Default,,0,0,0,,Oh, Burton, you\Nwon't believe it.
+Dialogue: 0,0:05:36.96,0:05:40.13,Default,,0,0,0,,{\i1}Our flight got diverted{\i0}\N{\i1}and now we're snowed in!{\i0}
+Dialogue: 0,0:05:40.13,0:05:41.33,Default,,0,0,0,,Snowed in?
+Dialogue: 0,0:05:41.33,0:05:44.36,Default,,0,0,0,,Then you won't be\Nhere for Christmas?
+Dialogue: 0,0:05:44.37,0:05:47.51,Default,,0,0,0,,We're just taking a\Nlittle detour is all!
+Dialogue: 0,0:05:47.51,0:05:48.84,Default,,0,0,0,,That's our train.
+Dialogue: 0,0:05:48.84,0:05:50.21,Default,,0,0,0,,Gotta go, son!
+Dialogue: 0,0:05:50.21,0:05:51.48,Default,,0,0,0,,See you tomorrow, honey!
+Dialogue: 0,0:05:51.48,0:05:53.41,Default,,0,0,0,,Give the munchkins\Na squeeze for us!
+Dialogue: 0,0:05:53.41,0:05:54.84,Default,,0,0,0,,{\i1}Ta ta!{\i0}
+Dialogue: 0,0:05:54.85,0:05:57.38,Default,,0,0,0,,Are Grandma and Grandpa\Nstill coming, Daddy?
+Dialogue: 0,0:05:57.38,0:05:59.38,Default,,0,0,0,,You bet they are, sweetie.
+Dialogue: 0,0:05:59.38,0:06:03.05,Default,,0,0,0,,They'll be here tomorrow,\Nin time for Christmas Eve!
+Dialogue: 0,0:06:03.06,0:06:04.26,Default,,0,0,0,,Ha! Ha! Ha!
+Dialogue: 0,0:06:04.26,0:06:06.59,Default,,0,0,0,,Hoooraaaay Christmas!
+Dialogue: 0,0:06:06.59,0:06:08.26,Default,,0,0,0,,That settles it.
+Dialogue: 0,0:06:08.26,0:06:11.09,Default,,0,0,0,,A real, old fashioned,\NBurtonburger Christmas
+Dialogue: 0,0:06:11.10,0:06:13.43,Default,,0,0,0,,deserves a real\Nold-fashioned tree!
+Dialogue: 0,0:06:17.40,0:06:19.84,Default,,0,0,0,,You call that a\NChristmas elf?
+Dialogue: 0,0:06:19.84,0:06:22.91,Default,,0,0,0,,You glued pine needles\Non a garden gnome!
+Dialogue: 0,0:06:22.91,0:06:25.28,Default,,0,0,0,,Why I oughta ...
+Dialogue: 0,0:06:26.51,0:06:28.38,Default,,0,0,0,,That's Santa, Mr. Kat.
+Dialogue: 0,0:06:28.38,0:06:30.61,Default,,0,0,0,,He brings everything\Nyou want for Christmas.
+Dialogue: 0,0:06:35.29,0:06:37.93,Default,,0,0,0,,I have my list\Nhere somewhere.
+Dialogue: 0,0:06:37.92,0:06:39.25,Default,,0,0,0,,Ho Ho!
+Dialogue: 0,0:06:39.26,0:06:40.29,Default,,0,0,0,,Gurk!
+Dialogue: 0,0:06:40.29,0:06:41.59,Default,,0,0,0,,Oof! Please!
+Dialogue: 0,0:06:41.59,0:06:43.92,Default,,0,0,0,,Take my wallet,\Npurple iguana!
+Dialogue: 0,0:06:45.36,0:06:48.46,Default,,0,0,0,,{\i1}I'm not Santa. I{\i0}\N{\i1}don't bring toys.{\i0}
+Dialogue: 0,0:06:48.47,0:06:51.07,Default,,0,0,0,,I make pies. I'm\Nthe pie guy!
+Dialogue: 0,0:06:51.07,0:06:52.64,Default,,0,0,0,,Pie guy!
+Dialogue: 0,0:06:56.14,0:06:57.21,Default,,0,0,0,,Ohhhh.
+Dialogue: 0,0:06:57.21,0:06:59.68,Default,,0,0,0,,That wasn't a fake beard.
+Dialogue: 0,0:06:59.68,0:07:01.41,Default,,0,0,0,,Come on, Mr. Kat.
+Dialogue: 0,0:07:01.41,0:07:03.38,Default,,0,0,0,,We're going to chop\Ndown our Christmas tree.
+Dialogue: 0,0:07:06.89,0:07:08.46,Default,,0,0,0,,{\i1}How about that one, Dad?{\i0}
+Dialogue: 0,0:07:08.45,0:07:09.42,Default,,0,0,0,,Nope! Too short!
+Dialogue: 0,0:07:09.42,0:07:10.42,Default,,0,0,0,,That one?
+Dialogue: 0,0:07:10.42,0:07:12.22,Default,,0,0,0,,{\i1}Oh! That one.{\i0}
+Dialogue: 0,0:07:12.22,0:07:13.29,Default,,0,0,0,,Too lopsided.
+Dialogue: 0,0:07:14.33,0:07:15.96,Default,,0,0,0,,That one?
+Dialogue: 0,0:07:15.96,0:07:17.46,Default,,0,0,0,,Nah. Wrong green.
+Dialogue: 0,0:07:17.46,0:07:21.26,Default,,0,0,0,,Dad, how do we know when\Nwe find the right tree?
+Dialogue: 0,0:07:21.27,0:07:23.00,Default,,0,0,0,,We'll know it\Nwhen we see it.
+Dialogue: 0,0:07:23.00,0:07:26.54,Default,,0,0,0,,This must be where they\Nhide the primo stuff!
+Dialogue: 0,0:07:27.27,0:07:29.17,Default,,0,0,0,,Uh Dad?
+Dialogue: 0,0:07:29.17,0:07:32.17,Default,,0,0,0,,I'm not sure this is still\Npart of the tree farm.
+Dialogue: 0,0:07:32.18,0:07:35.11,Default,,0,0,0,,{\i1}There! It's perfect!{\i0}
+Dialogue: 0,0:07:35.11,0:07:37.18,Default,,0,0,0,,A real Christmas tree!
+Dialogue: 0,0:07:37.18,0:07:39.45,Default,,0,0,0,,{\i1}Isn't it a little... big?{\i0}
+Dialogue: 0,0:07:39.45,0:07:44.02,Default,,0,0,0,,Your Grandpa and I used to\Nchop down trees twice that size.
+Dialogue: 0,0:07:51.46,0:07:53.29,Default,,0,0,0,,TIMBER!
+Dialogue: 0,0:07:54.43,0:07:55.36,Default,,0,0,0,,Yaaay!
+Dialogue: 0,0:07:56.64,0:07:58.14,Default,,0,0,0,,Uh oh.
+Dialogue: 0,0:07:58.14,0:07:59.31,Default,,0,0,0,,{\i1}Hey!{\i0}
+Dialogue: 0,0:07:59.30,0:08:00.50,Default,,0,0,0,,Time to go. Dad!
+Dialogue: 0,0:08:00.51,0:08:01.58,Default,,0,0,0,,You are so right!
+Dialogue: 0,0:08:04.18,0:08:05.48,Default,,0,0,0,,Hang on, everybody!
+Dialogue: 0,0:08:05.48,0:08:07.98,Default,,0,0,0,,Whoooaah!
+Dialogue: 0,0:08:16.05,0:08:17.45,Default,,0,0,0,,That's better!
+Dialogue: 0,0:08:17.46,0:08:19.29,Default,,0,0,0,,We're flying!
+Dialogue: 0,0:08:19.29,0:08:20.49,Default,,0,0,0,,Just like Santa's sleigh!
+Dialogue: 0,0:08:21.69,0:08:22.96,Default,,0,0,0,,Whoooaaa!
+Dialogue: 0,0:08:22.96,0:08:23.66,Default,,0,0,0,,Ooooff!
+Dialogue: 0,0:08:27.30,0:08:28.67,Default,,0,0,0,,Ho Ho Hoiiieee!
+Dialogue: 0,0:08:28.67,0:08:30.40,Default,,0,0,0,,Out of the way!
+Dialogue: 0,0:08:30.40,0:08:31.53,Default,,0,0,0,,Whooooaaah!
+Dialogue: 0,0:08:34.11,0:08:38.41,Default,,0,0,0,,That's for the pies and the\Ntrees and uh, anything else!
+Dialogue: 0,0:08:38.41,0:08:40.48,Default,,0,0,0,,Come on, kids, into the car!
+Dialogue: 0,0:08:42.55,0:08:44.48,Default,,0,0,0,,See, Mr. Kat?
+Dialogue: 0,0:08:44.48,0:08:47.48,Default,,0,0,0,,Now we have a tree for Santa\Nto put my presents under.
+Dialogue: 0,0:08:47.49,0:08:50.06,Default,,0,0,0,,I think it might\Nbe a bit too tall.
+Dialogue: 0,0:08:50.06,0:08:50.66,Default,,0,0,0,,Coop.
+Dialogue: 0,0:08:50.66,0:08:52.73,Default,,0,0,0,,This tree is perfect,
+Dialogue: 0,0:08:52.72,0:08:55.32,Default,,0,0,0,,just like our family\NChristmas is gonna be.
+Dialogue: 0,0:08:57.00,0:08:58.37,Default,,0,0,0,,I got it!
+Dialogue: 0,0:08:58.36,0:08:59.43,Default,,0,0,0,,{\i1}Hello?{\i0}
+Dialogue: 0,0:08:59.43,0:09:00.20,Default,,0,0,0,,Coop?
+Dialogue: 0,0:09:00.20,0:09:01.23,Default,,0,0,0,,Oh, sweetheart!
+Dialogue: 0,0:09:01.23,0:09:03.70,Default,,0,0,0,,Our train was cut\Noff by an avalanche.
+Dialogue: 0,0:09:03.70,0:09:05.03,Default,,0,0,0,,An avalanche?
+Dialogue: 0,0:09:05.04,0:09:05.67,Default,,0,0,0,,What?
+Dialogue: 0,0:09:05.67,0:09:06.64,Default,,0,0,0,,Are they all right?
+Dialogue: 0,0:09:06.64,0:09:07.64,Default,,0,0,0,,Are they still coming?
+Dialogue: 0,0:09:07.64,0:09:09.11,Default,,0,0,0,,Of course!
+Dialogue: 0,0:09:09.11,0:09:11.54,Default,,0,0,0,,Abominable Snowmen\Ncouldn't keep us away!
+Dialogue: 0,0:09:11.54,0:09:12.61,Default,,0,0,0,,Mush!
+Dialogue: 0,0:09:12.61,0:09:13.64,Default,,0,0,0,,Toodles!
+Dialogue: 0,0:09:16.31,0:09:19.01,Default,,0,0,0,,They're still coming... maybe.
+Dialogue: 0,0:09:19.02,0:09:19.65,Default,,0,0,0,,Probably?
+Dialogue: 0,0:09:24.05,0:09:26.75,Default,,0,0,0,,Yep. Not too tall at all.
+Dialogue: 0,0:09:30.39,0:09:33.36,Default,,0,0,0,,There hasn't been a single\NKat-related mishap all day!
+Dialogue: 0,0:09:33.37,0:09:36.07,Default,,0,0,0,,To what do we owe this\Nvacation from mayhem?
+Dialogue: 0,0:09:36.07,0:09:39.41,Default,,0,0,0,,You'd be surprised what a little\NChristmas spirit can accomplish!
+Dialogue: 0,0:09:39.40,0:09:42.17,Default,,0,0,0,,Ah, sport, I'll never\Nstop being surprised
+Dialogue: 0,0:09:42.17,0:09:43.57,Default,,0,0,0,,at what you can accomplish.
+Dialogue: 0,0:09:46.11,0:09:49.68,Default,,0,0,0,,Millie, I didn't hide\Nyour presents in my room.
+Dialogue: 0,0:09:51.42,0:09:53.35,Default,,0,0,0,,I was just checking that\Nthere were presents
+Dialogue: 0,0:09:53.35,0:09:55.22,Default,,0,0,0,,for Grandma and Grandpa!
+Dialogue: 0,0:09:55.22,0:09:58.22,Default,,0,0,0,,Doh! Presents for\NGrandma and Grandpa!
+Dialogue: 0,0:09:59.46,0:10:03.60,Default,,0,0,0,,Dad! What a coincidence, we\Nwere just talking about you.
+Dialogue: 0,0:10:03.60,0:10:04.57,Default,,0,0,0,,I can't hear you.
+Dialogue: 0,0:10:04.56,0:10:05.53,Default,,0,0,0,,Must be a --
+Dialogue: 0,0:10:05.53,0:10:07.30,Default,,0,0,0,,bad connection!
+Dialogue: 0,0:10:07.30,0:10:09.53,Default,,0,0,0,,We ran into a little\Nhiccup but don't worry.
+Dialogue: 0,0:10:09.53,0:10:11.70,Default,,0,0,0,,We've made alternate\Ntravel arrangements!
+Dialogue: 0,0:10:11.70,0:10:14.40,Default,,0,0,0,,Gotta go. Bye, son!
+Dialogue: 0,0:10:14.41,0:10:16.48,Default,,0,0,0,,Shoo! Get offa there!
+Dialogue: 0,0:10:17.44,0:10:20.81,Default,,0,0,0,,Coop, your old man is\Nabout to do something
+Dialogue: 0,0:10:20.81,0:10:25.48,Default,,0,0,0,,What? Get caught under the\Nmistletoe with Old Lady Munson?
+Dialogue: 0,0:10:25.48,0:10:28.42,Default,,0,0,0,,No. Go shopping...
+Dialogue: 0,0:10:28.42,0:10:29.52,Default,,0,0,0,,at the mall...
+Dialogue: 0,0:10:29.52,0:10:32.52,Default,,0,0,0,,two days before Christmas.
+Dialogue: 0,0:10:32.52,0:10:35.09,Default,,0,0,0,,Shopping! WHEEEEE!
+Dialogue: 0,0:10:35.09,0:10:36.52,Default,,0,0,0,,Yeah! We're going to the mall!
+Dialogue: 0,0:10:41.33,0:10:42.36,Default,,0,0,0,,Meow!
+Dialogue: 0,0:10:44.67,0:10:45.87,Default,,0,0,0,,Grrrrrrrrrr!
+Dialogue: 0,0:10:45.87,0:10:47.44,Default,,0,0,0,,Oops, sorry.
+Dialogue: 0,0:10:47.44,0:10:49.47,Default,,0,0,0,,I should've knocked first.
+Dialogue: 0,0:10:50.51,0:10:51.44,Default,,0,0,0,,No! No fight!
+Dialogue: 0,0:10:51.44,0:10:52.54,Default,,0,0,0,,It's Christmas.
+Dialogue: 0,0:10:52.54,0:10:53.67,Default,,0,0,0,,Peace on Earth, right?
+Dialogue: 0,0:10:55.35,0:10:58.18,Default,,0,0,0,,And on any other\Nplanet or dimension
+Dialogue: 0,0:10:58.18,0:10:59.75,Default,,0,0,0,,or test tube or whatever!
+Dialogue: 0,0:11:01.42,0:11:03.49,Default,,0,0,0,,Really? That's the spirit!
+Dialogue: 0,0:11:03.49,0:11:04.22,Default,,0,0,0,,Waaugh!
+Dialogue: 0,0:11:04.22,0:11:05.49,Default,,0,0,0,,{\i1}Hey! Stop that!{\i0}
+Dialogue: 0,0:11:05.49,0:11:06.86,Default,,0,0,0,,{\i1}Give me a break!{\i0}
+Dialogue: 0,0:11:06.86,0:11:08.23,Default,,0,0,0,,{\i1}Gaaah.{\i0}
+Dialogue: 0,0:11:10.36,0:11:13.46,Default,,0,0,0,,We're going to\Nthe mall, Mr. Kat!
+Dialogue: 0,0:11:13.47,0:11:15.50,Default,,0,0,0,,And you know who's there?
+Dialogue: 0,0:11:15.50,0:11:17.40,Default,,0,0,0,,{\i1}Santa!{\i0}
+Dialogue: 0,0:11:17.40,0:11:18.47,Default,,0,0,0,,Hmmmmmm.
+Dialogue: 0,0:11:18.47,0:11:19.54,Default,,0,0,0,,Heh heh heh.
+Dialogue: 0,0:11:35.22,0:11:36.82,Default,,0,0,0,,Okay. We're seeing Santa.
+Dialogue: 0,0:11:36.82,0:11:38.25,Default,,0,0,0,,But then we're outta here.
+Dialogue: 0,0:11:38.26,0:11:39.49,Default,,0,0,0,,Ha ha ha ha!
+Dialogue: 0,0:11:39.49,0:11:41.62,Default,,0,0,0,,Check out who's\Nvisiting Santa!
+Dialogue: 0,0:11:41.63,0:11:45.70,Default,,0,0,0,,Do you still believe in\NSanta, Little Coopy-Coo?
+Dialogue: 0,0:11:45.70,0:11:48.23,Default,,0,0,0,,And you're in line\Nbecause ...
+Dialogue: 0,0:11:48.23,0:11:50.16,Default,,0,0,0,,Uh, we're just here for\Nthe candy canes.
+Dialogue: 0,0:11:50.17,0:11:52.37,Default,,0,0,0,,Yeah. Cause, uh...
+Dialogue: 0,0:11:52.37,0:11:53.74,Default,,0,0,0,,You can't get them\Nanywhere else.
+Dialogue: 0,0:11:55.44,0:11:56.77,Default,,0,0,0,,Sure!
+Dialogue: 0,0:11:56.78,0:11:57.75,Default,,0,0,0,,Hi Coop!
+Dialogue: 0,0:11:57.74,0:11:58.97,Default,,0,0,0,,Thought I saw you here!
+Dialogue: 0,0:11:58.98,0:12:01.48,Default,,0,0,0,,Getting a little\Nlast-minute shopping in?
+Dialogue: 0,0:12:01.48,0:12:04.38,Default,,0,0,0,,Nah, Dad does all\Nour shopping online.
+Dialogue: 0,0:12:04.38,0:12:05.85,Default,,0,0,0,,He just comes here to gloat.
+Dialogue: 0,0:12:05.85,0:12:07.38,Default,,0,0,0,,Ha! Up your face!
+Dialogue: 0,0:12:07.39,0:12:09.39,Default,,0,0,0,,I finished shopping\Nmonths ago.
+Dialogue: 0,0:12:09.39,0:12:10.49,Default,,0,0,0,,{\i1}Ha ha ha ha.{\i0}
+Dialogue: 0,0:12:10.49,0:12:13.63,Default,,0,0,0,,Dad, can Dennis and I\Ncheck out some stores?
+Dialogue: 0,0:12:13.63,0:12:15.63,Default,,0,0,0,,Sure. Just don't go too far.
+Dialogue: 0,0:12:15.63,0:12:17.73,Default,,0,0,0,,Speed it up, up there!
+Dialogue: 0,0:12:17.73,0:12:19.36,Default,,0,0,0,,Ho ho ho!
+Dialogue: 0,0:12:19.36,0:12:20.69,Default,,0,0,0,,And what's your\Nname, little girl?
+Dialogue: 0,0:12:20.70,0:12:22.60,Default,,0,0,0,,Save it, Tubby, let's\Ncut to the chase.
+Dialogue: 0,0:12:22.60,0:12:25.40,Default,,0,0,0,,I want five angora sweaters\Nin raspberry, garnet,
+Dialogue: 0,0:12:25.40,0:12:27.67,Default,,0,0,0,,buttercup, wasabe\Nand twilight blush,
+Dialogue: 0,0:12:27.67,0:12:29.60,Default,,0,0,0,,which as you know,\Nis the new pink.
+Dialogue: 0,0:12:29.61,0:12:31.51,Default,,0,0,0,,Santa will see\Nwhat he can do.
+Dialogue: 0,0:12:31.51,0:12:32.58,Default,,0,0,0,,Ho ho ho!
+Dialogue: 0,0:12:32.58,0:12:34.45,Default,,0,0,0,,Smile for the camera!
+Dialogue: 0,0:12:36.58,0:12:38.25,Default,,0,0,0,,{\i1}How's the cease{\i0}\N{\i1}fire working?{\i0}
+Dialogue: 0,0:12:38.25,0:12:39.85,Default,,0,0,0,,I ceased, Kat fired.
+Dialogue: 0,0:12:39.85,0:12:42.28,Default,,0,0,0,,He doesn't get the whole\NChristmas spirit thing.
+Dialogue: 0,0:12:42.29,0:12:44.62,Default,,0,0,0,,Maybe they don't have\NChristmas where he's from.
+Dialogue: 0,0:12:44.62,0:12:48.46,Default,,0,0,0,,All Dad really wants is an\Nold-fashioned family Christmas.
+Dialogue: 0,0:12:52.46,0:12:53.23,Default,,0,0,0,,Hello?
+Dialogue: 0,0:12:53.23,0:12:54.96,Default,,0,0,0,,Mom? Are you close?
+Dialogue: 0,0:12:54.97,0:12:58.04,Default,,0,0,0,,Well, let's just say\Nwe're getting warm.
+Dialogue: 0,0:12:58.04,0:12:59.34,Default,,0,0,0,,See you soon!
+Dialogue: 0,0:12:59.34,0:13:01.24,Default,,0,0,0,,Kick harder, dear.
+Dialogue: 0,0:13:01.24,0:13:03.01,Default,,0,0,0,,Doing my best, sweetie.
+Dialogue: 0,0:13:03.97,0:13:05.87,Default,,0,0,0,,We have to be gentle.
+Dialogue: 0,0:13:05.88,0:13:07.95,Default,,0,0,0,,We don't want to scare\NSanta's reindeer
+Dialogue: 0,0:13:07.95,0:13:10.28,Default,,0,0,0,,or they might fly away.
+Dialogue: 0,0:13:10.28,0:13:14.88,Default,,0,0,0,,{\i1}They're fast enough to fly all{\i0}\N{\i1}over the world in one night.{\i0}
+Dialogue: 0,0:13:14.89,0:13:16.82,Default,,0,0,0,,Anywhere Santa wants to go.
+Dialogue: 0,0:13:16.82,0:13:18.35,Default,,0,0,0,,Hmmmmm.
+Dialogue: 0,0:13:21.53,0:13:27.40,Default,,0,0,0,,a new high-def video\Ncamera, and a jet pack\Nso I can fly to school!
+Dialogue: 0,0:13:27.40,0:13:29.37,Default,,0,0,0,,Gimme a baseball glove, running\Nshoes with earphone jacks,
+Dialogue: 0,0:13:29.37,0:13:30.47,Default,,0,0,0,,a Captain Blasteroid\Nplanetary probe
+Dialogue: 0,0:13:30.47,0:13:31.57,Default,,0,0,0,,and a solid gold\Nhockey stick!
+Dialogue: 0,0:13:31.57,0:13:33.64,Default,,0,0,0,,Santa's not making\Nany promises.
+Dialogue: 0,0:13:33.64,0:13:35.31,Default,,0,0,0,,Score!
+Dialogue: 0,0:13:37.61,0:13:39.41,Default,,0,0,0,,I bet Dad would like this.
+Dialogue: 0,0:13:39.41,0:13:42.35,Default,,0,0,0,,The Superstar 3000 EQ\NReflector telescope?
+Dialogue: 0,0:13:42.35,0:13:43.48,Default,,0,0,0,,{\i1}Who wouldn't?{\i0}
+Dialogue: 0,0:13:45.65,0:13:49.05,Default,,0,0,0,,Ho ho ho little\Ngir...AAAAHH!
+Dialogue: 0,0:13:49.05,0:13:51.72,Default,,0,0,0,,No pets allowed\Non Santa's knee!
+Dialogue: 0,0:13:52.99,0:13:54.42,Default,,0,0,0,,Go ahead young lady.
+Dialogue: 0,0:13:54.43,0:13:55.36,Default,,0,0,0,,Goodie!
+Dialogue: 0,0:14:00.93,0:14:04.00,Default,,0,0,0,,{\i1}Uh oh. Kat's on the move.{\i0}
+Dialogue: 0,0:14:04.00,0:14:07.90,Default,,0,0,0,,Meow! Meow!
+Dialogue: 0,0:14:07.91,0:14:11.38,Default,,0,0,0,,I'm not gonna let Kat\Nruin Dad's Christmas.
+Dialogue: 0,0:14:11.38,0:14:12.45,Default,,0,0,0,,Ho ho.
+Dialogue: 0,0:14:12.44,0:14:13.54,Default,,0,0,0,,Smile for the camera.
+Dialogue: 0,0:14:17.55,0:14:18.95,Default,,0,0,0,,Look out!
+Dialogue: 0,0:14:18.95,0:14:20.42,Default,,0,0,0,,Cool!
+Dialogue: 0,0:14:21.39,0:14:21.99,Default,,0,0,0,,Agh!
+Dialogue: 0,0:14:26.46,0:14:27.73,Default,,0,0,0,,Geronimo!
+Dialogue: 0,0:14:29.59,0:14:31.69,Default,,0,0,0,,Hi ho, reindeer away!
+Dialogue: 0,0:14:42.07,0:14:42.94,Default,,0,0,0,,Gotcha.
+Dialogue: 0,0:14:44.37,0:14:45.00,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:14:47.35,0:14:48.35,Default,,0,0,0,,Whaaa!
+Dialogue: 0,0:14:51.88,0:14:53.85,Default,,0,0,0,,{\i1}Oh, Mr. Kat!{\i0}
+Dialogue: 0,0:14:53.85,0:14:56.02,Default,,0,0,0,,Don't take a bath\Nin dirty Coop water.
+Dialogue: 0,0:14:56.02,0:14:57.75,Default,,0,0,0,,You'll get cooties.
+Dialogue: 0,0:14:59.56,0:15:01.83,Default,,0,0,0,,And you were doing\Nso well, son.
+Dialogue: 0,0:15:01.83,0:15:03.56,Default,,0,0,0,,But... but...
+Dialogue: 0,0:15:03.56,0:15:06.43,Default,,0,0,0,,One more stunt like that and\Nyou can forget about getting
+Dialogue: 0,0:15:06.43,0:15:08.53,Default,,0,0,0,,a Captain Blasteroid\NRocket for Christmas.
+Dialogue: 0,0:15:08.53,0:15:10.50,Default,,0,0,0,,Ohhhh.
+Dialogue: 0,0:15:10.50,0:15:12.93,Default,,0,0,0,,{\i1}Well, it looks like{\i0}\N{\i1}we won't be allowed{\i0}
+Dialogue: 0,0:15:12.94,0:15:14.87,Default,,0,0,0,,back in the mall\Nfor a while.
+Dialogue: 0,0:15:14.87,0:15:17.50,Default,,0,0,0,,But on the plus side, we\Nwon't be allowed
+Dialogue: 0,0:15:17.51,0:15:19.44,Default,,0,0,0,,back in the mall\Nfor a while.
+Dialogue: 0,0:15:19.44,0:15:21.51,Default,,0,0,0,,Nothing says\Nold-fashioned Christmas
+Dialogue: 0,0:15:21.51,0:15:23.94,Default,,0,0,0,,like Grandma's Christmas\Ncookie recipe.
+Dialogue: 0,0:15:23.95,0:15:26.58,Default,,0,0,0,,The secret is to\Nuse lots of candy!
+Dialogue: 0,0:15:26.58,0:15:29.01,Default,,0,0,0,,That's exactly what I\Nused to tell your Grandma!
+Dialogue: 0,0:15:30.52,0:15:31.89,Default,,0,0,0,,Sorry, Dad.
+Dialogue: 0,0:15:31.89,0:15:33.92,Default,,0,0,0,,Yeah, let's just make it\Nthe last incident
+Dialogue: 0,0:15:33.93,0:15:35.53,Default,,0,0,0,,before Christmas, okay?
+Dialogue: 0,0:15:35.53,0:15:38.40,Default,,0,0,0,,We don't want any\Nmore accidents.
+Dialogue: 0,0:15:38.40,0:15:39.40,Default,,0,0,0,,Okay.
+Dialogue: 0,0:15:41.87,0:15:42.67,Default,,0,0,0,,Hello?
+Dialogue: 0,0:15:42.67,0:15:43.57,Default,,0,0,0,,Mom!
+Dialogue: 0,0:15:43.57,0:15:44.54,Default,,0,0,0,,Don't tell me.
+Dialogue: 0,0:15:44.54,0:15:45.97,Default,,0,0,0,,Your Sherpa got lost?
+Dialogue: 0,0:15:45.97,0:15:48.57,Default,,0,0,0,,An alligator ate\Nyour luggage?
+Dialogue: 0,0:15:48.57,0:15:50.64,Default,,0,0,0,,Oh, don't be silly, Burton.
+Dialogue: 0,0:15:50.64,0:15:52.81,Default,,0,0,0,,We just got a little\Nblown off course.
+Dialogue: 0,0:15:52.81,0:15:54.94,Default,,0,0,0,,Pass the sunblock,\Nsugar pie.
+Dialogue: 0,0:15:54.95,0:15:57.42,Default,,0,0,0,,Never fear, we'll be\Nthere for Christmas
+Dialogue: 0,0:15:57.42,0:15:59.09,Default,,0,0,0,,with jingle bells\Non our toes!
+Dialogue: 0,0:15:59.08,0:16:00.51,Default,,0,0,0,,Bye!
+Dialogue: 0,0:16:00.52,0:16:02.02,Default,,0,0,0,,But.. but it's\NChristmas Eve.
+Dialogue: 0,0:16:02.02,0:16:04.45,Default,,0,0,0,,If they don't make it, we\Nwon't have a traditional
+Dialogue: 0,0:16:04.46,0:16:05.59,Default,,0,0,0,,Burtonburger Christmas.
+Dialogue: 0,0:16:15.17,0:16:16.04,Default,,0,0,0,,Whoah!
+Dialogue: 0,0:16:16.03,0:16:20.47,Default,,0,0,0,,Ha. Now I know where you\Nget your bad looks from.
+Dialogue: 0,0:16:20.47,0:16:21.57,Default,,0,0,0,,Hissss!
+Dialogue: 0,0:16:21.57,0:16:22.57,Default,,0,0,0,,Just kidding!
+Dialogue: 0,0:16:23.87,0:16:25.14,Default,,0,0,0,,{\i1}Hey, put that down!{\i0}
+Dialogue: 0,0:16:26.48,0:16:27.55,Default,,0,0,0,,Okay, okay!
+Dialogue: 0,0:16:27.55,0:16:29.55,Default,,0,0,0,,Here's your\Nthingamajiggy back!
+Dialogue: 0,0:16:32.45,0:16:33.78,Default,,0,0,0,,How about a truce?
+Dialogue: 0,0:16:33.79,0:16:34.72,Default,,0,0,0,,Please?
+Dialogue: 0,0:16:34.72,0:16:36.02,Default,,0,0,0,,Just 'til after Christmas.
+Dialogue: 0,0:16:36.02,0:16:37.75,Default,,0,0,0,,So Dad can have\Nhis happy holiday.
+Dialogue: 0,0:16:42.53,0:16:45.60,Default,,0,0,0,,Wouldn't you like to\Nhave a nice Christmas
+Dialogue: 0,0:16:45.60,0:16:46.57,Default,,0,0,0,,{\i1}with your family?{\i0}
+Dialogue: 0,0:16:46.56,0:16:48.86,Default,,0,0,0,,{\i1}Millie, I told you--{\i0}
+Dialogue: 0,0:16:48.87,0:16:49.84,Default,,0,0,0,,Gaah!
+Dialogue: 0,0:16:49.83,0:16:51.63,Default,,0,0,0,,Coop! Get down from there!
+Dialogue: 0,0:16:51.64,0:16:53.04,Default,,0,0,0,,Aaaaahhh!
+Dialogue: 0,0:16:53.04,0:16:54.24,Default,,0,0,0,,I meant safely!
+Dialogue: 0,0:16:55.71,0:16:57.48,Default,,0,0,0,,I'm okay, Dad.
+Dialogue: 0,0:16:57.48,0:16:58.75,Default,,0,0,0,,Good.
+Dialogue: 0,0:16:58.74,0:17:00.57,Default,,0,0,0,,Now I can switch\Nto angry mode.
+Dialogue: 0,0:17:00.58,0:17:02.21,Default,,0,0,0,,Don't scare me like that!
+Dialogue: 0,0:17:08.59,0:17:10.59,Default,,0,0,0,,Shut your pie-hole,\Nyou fleabag!
+Dialogue: 0,0:17:20.73,0:17:22.80,Default,,0,0,0,,Millie, the only place\Nyou'll find your presents
+Dialogue: 0,0:17:22.80,0:17:25.84,Default,,0,0,0,,from Santa is under\Nthe tree... tomorrow.
+Dialogue: 0,0:17:25.84,0:17:28.07,Default,,0,0,0,,We'll see about that!
+Dialogue: 0,0:17:28.91,0:17:30.11,Default,,0,0,0,,Whew. That was close.
+Dialogue: 0,0:17:30.11,0:17:34.65,Default,,0,0,0,,Dad's favourite hiding\Nspot still works!
+Dialogue: 0,0:17:53.96,0:17:57.30,Default,,0,0,0,,My popcorn strings are going to\Nmake the tree look so pretty.
+Dialogue: 0,0:17:57.30,0:17:59.30,Default,,0,0,0,,I think the tree would\Nlook even better
+Dialogue: 0,0:17:59.30,0:18:02.67,Default,,0,0,0,,with a Captain\NBlasteroid Boosterific\NRocket Ripper under it.
+Dialogue: 0,0:18:02.67,0:18:05.14,Default,,0,0,0,,Ooooh. Subtle.
+Dialogue: 0,0:18:05.14,0:18:08.88,Default,,0,0,0,,I bet you one of those\Ncould make it to the\Nmoon ... or further.
+Dialogue: 0,0:18:08.88,0:18:11.08,Default,,0,0,0,,Whoah! No heights\Nfor you pal.
+Dialogue: 0,0:18:11.08,0:18:12.21,Default,,0,0,0,,And nothing breakable.
+Dialogue: 0,0:18:12.22,0:18:15.12,Default,,0,0,0,,But... okay Dad.
+Dialogue: 0,0:18:15.12,0:18:17.32,Default,,0,0,0,,Look, Daddy, it's snowing!
+Dialogue: 0,0:18:17.32,0:18:19.29,Default,,0,0,0,,It sure is, sweet pea.
+Dialogue: 0,0:18:19.29,0:18:21.66,Default,,0,0,0,,We're having a\Nwhite Christmas!
+Dialogue: 0,0:18:23.23,0:18:25.67,Default,,0,0,0,,{\i1}I hope Grandma and{\i0}\N{\i1}Grandpa get through.{\i0}
+Dialogue: 0,0:18:25.66,0:18:27.93,Default,,0,0,0,,That's a lot of snow.
+Dialogue: 0,0:18:27.93,0:18:30.30,Default,,0,0,0,,I wonder who will\Nshovel the walkway.
+Dialogue: 0,0:18:30.30,0:18:31.33,Default,,0,0,0,,Hmmm?
+Dialogue: 0,0:18:51.19,0:18:52.19,Default,,0,0,0,,Huh?
+Dialogue: 0,0:18:52.19,0:18:53.32,Default,,0,0,0,,Ahhhh!
+Dialogue: 0,0:18:56.89,0:19:00.79,Default,,0,0,0,,No. It's none of my business\Nwhat he does to Munson's sleigh.
+Dialogue: 0,0:19:00.80,0:19:01.70,Default,,0,0,0,,Ow!
+Dialogue: 0,0:19:03.23,0:19:06.87,Default,,0,0,0,,Agh! What don't you\Nget about Christmas?
+Dialogue: 0,0:19:07.81,0:19:11.38,Default,,0,0,0,,You know, good will\Ntoward ... Agh!
+Dialogue: 0,0:19:11.38,0:19:14.38,Default,,0,0,0,,What good's a ceasefire\Nwith you anyway?
+Dialogue: 0,0:19:14.38,0:19:16.35,Default,,0,0,0,,Bring it on, you mutant elf!
+Dialogue: 0,0:19:16.35,0:19:18.62,Default,,0,0,0,,{\i1}Five! Four! Three!{\i0}
+Dialogue: 0,0:19:18.62,0:19:20.29,Default,,0,0,0,,{\i1}A Captain Blasteroid rocket?{\i0}
+Dialogue: 0,0:19:20.28,0:19:21.88,Default,,0,0,0,,Is that my\NChristmas present?
+Dialogue: 0,0:19:21.89,0:19:26.23,Default,,0,0,0,,{\i1}Two! One! We have lift-off!{\i0}
+Dialogue: 0,0:19:26.22,0:19:27.32,Default,,0,0,0,,Waaahhh!
+Dialogue: 0,0:19:29.79,0:19:33.66,Default,,0,0,0,,Oh man! I should've paid a\Nlittle extra for business class.
+Dialogue: 0,0:19:36.00,0:19:37.13,Default,,0,0,0,,Santa!
+Dialogue: 0,0:19:37.14,0:19:38.77,Default,,0,0,0,,Santa!
+Dialogue: 0,0:19:38.77,0:19:39.87,Default,,0,0,0,,Santa! Doh!
+Dialogue: 0,0:19:42.24,0:19:43.11,Default,,0,0,0,,Wahhhhhhhh!
+Dialogue: 0,0:19:46.14,0:19:46.94,Default,,0,0,0,,Uh oh.
+Dialogue: 0,0:19:46.94,0:19:50.91,Default,,0,0,0,,AAAAAAHHHHHH!!!!
+Dialogue: 0,0:19:52.42,0:19:54.72,Default,,0,0,0,,Santa! Daddy! Daddy!
+Dialogue: 0,0:20:01.16,0:20:02.13,Default,,0,0,0,,Mr. Kat!
+Dialogue: 0,0:20:02.13,0:20:03.90,Default,,0,0,0,,You were one of\NSanta's helpers.
+Dialogue: 0,0:20:03.90,0:20:05.33,Default,,0,0,0,,Coop! Are you all right?
+Dialogue: 0,0:20:08.37,0:20:09.94,Default,,0,0,0,,Ho ho ho ho!
+Dialogue: 0,0:20:09.93,0:20:12.10,Default,,0,0,0,,Merry Christmas!
+Dialogue: 0,0:20:12.10,0:20:14.27,Default,,0,0,0,,Santa?
+Dialogue: 0,0:20:14.27,0:20:15.84,Default,,0,0,0,,'Fraid not.
+Dialogue: 0,0:20:15.84,0:20:17.31,Default,,0,0,0,,Will your Grandpa do?
+Dialogue: 0,0:20:17.31,0:20:18.38,Default,,0,0,0,,Grandpa!
+Dialogue: 0,0:20:18.38,0:20:19.78,Default,,0,0,0,,Grandma!
+Dialogue: 0,0:20:19.78,0:20:22.68,Default,,0,0,0,,Oh, well hello, sugar plums.
+Dialogue: 0,0:20:22.68,0:20:25.31,Default,,0,0,0,,You've grown so big\Nsince we last saw you.
+Dialogue: 0,0:20:25.32,0:20:27.95,Default,,0,0,0,,You uh, you couldn't\Njust take a cab?
+Dialogue: 0,0:20:27.95,0:20:32.79,Default,,0,0,0,,We were lost until we followed\Nour very own Christmas star.
+Dialogue: 0,0:20:32.79,0:20:34.82,Default,,0,0,0,,{\i1}Come on inside.{\i0}
+Dialogue: 0,0:20:34.83,0:20:36.43,Default,,0,0,0,,{\i1}We made cookies!{\i0}
+Dialogue: 0,0:20:36.43,0:20:38.76,Default,,0,0,0,,{\i1}With lots of candies!{\i0}
+Dialogue: 0,0:20:42.00,0:20:43.77,Default,,0,0,0,,Come on, Mr. Kat.
+Dialogue: 0,0:20:45.14,0:20:46.14,Default,,0,0,0,,Coming Coop?
+Dialogue: 0,0:20:46.14,0:20:47.21,Default,,0,0,0,,In a minute.
+Dialogue: 0,0:20:47.21,0:20:49.31,Default,,0,0,0,,I've got one more\Npresent to wrap.
+Dialogue: 0,0:20:51.88,0:20:53.41,Default,,0,0,0,,Yay! Presents!
+Dialogue: 0,0:20:55.35,0:20:58.39,Default,,0,0,0,,Wow! It's a beaut! Thanks, son.
+Dialogue: 0,0:20:58.38,0:21:01.42,Default,,0,0,0,,I had something else for you\Nbut I can't find it anywhere.
+Dialogue: 0,0:21:02.45,0:21:03.92,Default,,0,0,0,,Meow.
+Dialogue: 0,0:21:03.92,0:21:05.02,Default,,0,0,0,,That's okay, Dad.
+Dialogue: 0,0:21:05.02,0:21:07.09,Default,,0,0,0,,Christmas isn't\Nalways about presents.
+Dialogue: 0,0:21:07.09,0:21:11.43,Default,,0,0,0,,Well, your grandpa and I have\Nsomething special for you, Coop.
+Dialogue: 0,0:21:11.43,0:21:13.03,Default,,0,0,0,,Thanks, Grandma and Grandpa.
+Dialogue: 0,0:21:14.37,0:21:16.77,Default,,0,0,0,,A Captain Blasteroid\NMoon Rocket!
+Dialogue: 0,0:21:16.77,0:21:18.34,Default,,0,0,0,,It really works too!
+Dialogue: 0,0:21:18.34,0:21:21.01,Default,,0,0,0,,{\i1}MEOW MEOW!{\i0}
+Dialogue: 0,0:21:22.04,0:21:23.34,Default,,0,0,0,,Hey Millie.
+Dialogue: 0,0:21:23.34,0:21:25.44,Default,,0,0,0,,I think there's another\Ngift under there.
+Dialogue: 0,0:21:26.98,0:21:28.85,Default,,0,0,0,,Mr. Kat!
+Dialogue: 0,0:21:28.85,0:21:31.95,Default,,0,0,0,,It must be from Santa Claus!
+Dialogue: 0,0:21:31.95,0:21:34.92,Default,,0,0,0,,Santa gave you a\Npicture of your family!
+Dialogue: 0,0:21:34.92,0:21:38.29,Default,,0,0,0,,{\i1}That's what Christmas{\i0}\N{\i1}families.{\i0}
+Dialogue: 0,0:21:38.29,0:21:40.46,Default,,0,0,0,,Even if they don't get\Nalong now and then.
+Dialogue: 0,0:21:40.46,0:21:41.29,Default,,0,0,0,,AAAAHHH!
+Dialogue: 0,0:21:41.29,0:21:42.82,Default,,0,0,0,,Heh heh.
+Dialogue: 0,0:21:42.83,0:21:44.53,Default,,0,0,0,,Merry Christmas, Kat.
+Dialogue: 0,0:21:44.53,0:21:47.20,Default,,0,0,0,,I love you, Mr. Kat.
+Dialogue: 0,0:21:47.20,0:21:49.30,Default,,0,0,0,,{\i1}All of us together.{\i0}
+Dialogue: 0,0:21:49.30,0:21:52.03,Default,,0,0,0,,{\i1}This is the family{\i0}\N{\i1}Christmas I really wanted.{\i0}
+Dialogue: 0,0:21:52.04,0:21:52.84,Default,,0,0,0,,{\i1}Uh oh.{\i0}
+Dialogue: 0,0:21:55.54,0:21:56.31,Default,,0,0,0,,COOP!
